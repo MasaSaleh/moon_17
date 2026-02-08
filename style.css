@@ -1,0 +1,176 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+.header {
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.header__row {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #111;
+}
+
+.logo__mark{
+  width: 34px;
+  height: 34px;
+  border: 1px solid #111;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.logo__text{
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav{
+  display: flex;
+  gap: 28px;
+}
+
+.nav__link{
+  text-decoration: none;
+  color: #222;
+  font-size: 13px;
+}
+
+.icons{
+  display: flex;
+  gap: 14px;
+}
+
+.icon{
+  text-decoration: none;
+  color: #111;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.hero {
+  position: relative;
+  height: 430px;
+
+  width: 85%;
+  margin: auto;
+
+  background: url("./img/flat-lay-composition-different-sized-plates\ 1.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero__content {
+  position: absolute;
+  top: 0;
+  left: 120px; 
+
+  width: 360px;
+  height: 100%;
+
+  background: #7b6a61;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 40px;
+}
+
+.hero__icon {
+  width: 65px;
+  height: 65px;
+  border: 2px solid white;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.hero__small {
+  font-size: 13px;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.hero__title {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.hero__btn {
+  display: inline-block;
+  padding: 12px 45px;
+  background: white;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.collection {
+  margin-top: 60px;  
+}
+
+.collection__grid {
+  width: 85%;
+  margin: auto;
+
+  display: flex;
+  justify-content: center;  
+  gap: 50px;
+}
+
+
+.collection__card {
+  text-align: center;
+}
+
+.collection__card img {
+   width: 230px;
+  height: 230px;
+
+  object-fit: cover;
+  display: block;
+}
+
+.collection__card h3 {
+  margin-top: 12px;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 3px;
+  text-transform: uppercase;
+
+  color: #333;
+}
